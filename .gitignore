@@ -7,3 +7,4 @@ vcpkg_installed/
 *.yaml.tmp
 *.yml.tmp
 .DS_Store
+test-report.xml
